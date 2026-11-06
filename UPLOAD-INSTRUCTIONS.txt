@@ -1,0 +1,27 @@
+MIA CHOI STUDIO — HOMEPAGE V1
+
+The package includes:
+ index.html
+ styles.css
+ script.js
+ assets/ (8 compressed images)
+
+This package is ONLY the new root homepage. It does NOT replace or delete your existing /miachoi-converse-site/ project folder.
+
+GitHub repository:
+ https://github.com/Mia-Choi-Design/Mia-Choi-Design.github.io
+
+Upload the CONTENTS of this folder to the ROOT of your GitHub repository (same level as the old index.html). GitHub's web UI may refuse to upload index.html over an existing file. If so:
+ 1. Upload styles.css, script.js and assets/ to the repository root first.
+ 2. Open the repository's existing index.html and click Edit (pencil icon).
+ 3. Replace its contents with the contents of this package's index.html; commit.
+ 4. Go to Actions and confirm a successful pages build/deployment.
+ 5. Reload https://mia-choi-design.github.io/ (hard refresh if necessary).
+
+Important:
+ - The other work/project graphics (hero flower, Flea Market, TYPE, Avision, Data, About) are TEMPORARY LOW-RES CROPS from your original homepage screenshot. Replace them with originals when available.
+ - The Converse illustration is from your uploaded project materials.
+ - The Converse project link points to /miachoi-converse-site/ (your existing working project folder).
+ - Avision links to the live website you designed: https://www.avisionhome.com/.
+ - The contact link currently goes to https://www.miachoi.ca/contact; update it to your verified contact email or future contact solution before switching your custom domain away from Wix.
+ - Do NOT change domain DNS or cancel Wix yet.
