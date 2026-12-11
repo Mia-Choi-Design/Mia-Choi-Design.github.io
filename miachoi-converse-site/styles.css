@@ -75,7 +75,14 @@
 }
 
 /* Disable image enlargement on hover */
+.image-open img,
+.character-art img,
+.hero-shoe {
+    transition: transform 0.5s ease;
+}
+
 .image-open:hover img,
-.character-art:hover img {
-    transform: none;
+.character-art:hover img,
+.hero-visual:hover .hero-shoe {
+    transform: scale(1.05);
 }
