@@ -84,5 +84,5 @@
 .image-open:hover img,
 .character-art:hover img,
 .hero-visual:hover .hero-shoe {
-    transform: scale(1.05);
+    transform: scale(1.20)!important;
 }
