@@ -14,3 +14,68 @@
 @media (max-width:760px){.section-shell{width:calc(100% - 40px)}.site-header{width:calc(100% - 40px);height:74px}.brand{gap:12px}.brand-monogram{font-size:28px}.brand-divider{height:20px}.brand-name{font-size:9px}.nav{gap:17px;font-size:11px}.nav a:nth-child(2),.nav a:nth-child(4){display:none}.hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding-top:48px}.hero-copy{padding:0}.hero h1{font-size:clamp(70px,12vw,116px);margin:26px 0 22px;line-height:.88}.hero-description{font-size:14px;max-width:440px}.hero-meta{font-size:8px}.hero-visual{min-height:420px;width:calc(100% + 30px);margin:25px -15px 0}.hero-shoe{width:105%;transform:translate(0,0)}.hero-halo{width:85%;height:85%;top:8%;right:5%}.hero-side-note{display:none}.hero-bottom{width:100%;font-size:9px;padding-bottom:12px}.intro{padding-top:90px}.intro-grid{grid-template-columns:1fr;gap:18px;margin-bottom:35px}.editorial-heading{font-size:clamp(52px,10vw,80px)}.intro-copy{max-width:550px}.intro-copy p{font-size:14px}.feature-image .image-open{border-radius:38% 46% 6% 4%/6% 9% 7% 5%}.process{padding-top:100px}.process-heading{display:block;margin-bottom:35px}.process-heading p{max-width:450px;margin-top:23px}.sketch-grid{gap:15px}.sketch-panel img{aspect-ratio:.82}.character{margin-top:95px}.character-inner{display:flex;flex-direction:column;min-height:0;align-items:stretch}.character-copy{padding:75px 0 4px}.character-copy p{max-width:410px}.character-copy .editorial-heading{font-size:75px}.character-art{height:auto;margin:38px 0 65px;border-radius:120px 32px 95px 30px}.character-art img{height:auto;width:100%;object-fit:contain}.reference{padding-top:90px;padding-bottom:100px}.reference-top{display:block;margin-bottom:31px}.reference-top p{max-width:510px;margin-top:20px}.motion{padding:85px 0}.motion-inner{display:block}.motion-copy{margin-bottom:37px}.motion-copy .editorial-heading{font-size:80px}.motion-copy p{max-width:480px}.video-wrap{border-radius:18px 60px 18px 18px}.closing{padding-top:95px;padding-bottom:60px}.closing-layout{grid-template-columns:1fr;gap:22px}.closing .editorial-heading{font-size:clamp(70px,10vw,95px)}.closing-text{padding:0}.return-link{margin-top:70px}figcaption{font-size:9px}}
 @media (max-width:480px){.nav a:nth-child(3){display:none}.hero h1{font-size:clamp(67px,15vw,82px)}.eyebrow{font-size:8px;gap:10px}.eyebrow-rule{width:25px}.hero-visual{min-height:320px;margin-top:16px}.hero-bottom{font-size:8px}.hero-description{font-size:14px}.sketch-grid{grid-template-columns:1fr;gap:38px}.sketch-panel img{aspect-ratio:1.2}.character-copy .editorial-heading,.motion-copy .editorial-heading{font-size:68px}.character-art{height:auto;margin-top:33px}.reference-figure figcaption span:last-child{display:none}.closing .editorial-heading{font-size:73px}.footer-top{flex-wrap:wrap}.footer-copy{flex-basis:100%;margin-left:0;padding-left:0}.closing-text dl div{grid-template-columns:75px 1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.image-open img,.pill-link{transition:none!important}}
+
+/* ========================================
+   Portfolio Image Fix - Version 1
+   ======================================== */
+
+/* Remove decorative background */
+.hero-halo {
+    display: none;
+}
+
+/* Restore original hero image */
+.hero-shoe {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    mix-blend-mode: normal;
+    filter: none;
+    opacity: 1;
+    transform: none;
+}
+
+/* Improve image positioning */
+.hero-visual {
+    margin-left: 0;
+}
+
+/* Display original artwork */
+.character-art {
+    border-radius: 0;
+    background: #ffffff;
+    padding: 24px;
+    box-shadow: none;
+}
+
+.character-art img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    mix-blend-mode: normal;
+    filter: none;
+    opacity: 1;
+}
+
+/* Prevent cropping of sketches */
+.sketch-panel img {
+    aspect-ratio: auto;
+    object-fit: contain;
+    mix-blend-mode: normal;
+    filter: none;
+}
+
+/* Remove irregular image masks */
+.sketch-panel .image-open,
+.feature-image .image-open {
+    border-radius: 0;
+    background: #ffffff;
+}
+
+/* Disable image enlargement on hover */
+.image-open:hover img,
+.character-art:hover img {
+    transform: none;
+}
